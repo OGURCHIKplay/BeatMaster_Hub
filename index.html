@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeatMaster Hub | Помощник битмейкера</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- навигационная панель с фиксацией -->
+    <header class="header">
+        <div class="logo">BEAT<span>MASTER</span></div>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#tools" class="nav-link">Инструменты</a></li>
+                <li><a href="#features" class="nav-link">Преимущества</a></li>
+                <li><a href="#contact" class="nav-link">Подписка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- приветственный блок на flexbox -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Создавай хиты быстрее</h1>
+                <p class="hero-subtitle">Ультимативный набор инструментов для современных продюсеров и битмейкеров.</p>
+                <a href="#contact" class="btn-primary">Начать бесплатно</a>
+            </div>
+        </section>
+
+        <!-- блок с инструментами на grid -->
+        <section id="tools" class="tools-section">
+            <h2 class="section-title">Наши инструменты</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">BPM</div>
+                    <h3>BPM Таппер</h3>
+                    <p>Определяйте темп вашей идеи в реальном времени простым нажатием клавиши.</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">KEY</div>
+                    <h3>Scale Helper</h3>
+                    <p>Найдите идеальную тональность и подходящие аккорды для вашей мелодии.</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">KIT</div>
+                    <h3>Sample Manager</h3>
+                    <p>Библиотека для сортировки ваших ваншотов и лупов по категориям.</p>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-icon">MIX</div>
+                    <h3>Mixing Guide</h3>
+                    <p>Интерактивные шпаргалки по эквализации и компрессии инструментов.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- дополнительная информация -->
+        <section id="features" class="features-section">
+            <div class="feature-item">
+                <div class="feature-text">
+                    <h2>Профессиональный подход</h2>
+                    <p>Мы собрали все необходимые утилиты в одном месте, чтобы вы не отвлекались от творческого процесса.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- секция с формой обратной связи -->
+        <section id="contact" class="contact-section">
+            <div class="form-container">
+                <h2>Стань частью комьюнити</h2>
+                <p>Получай секретные паки и советы по сведению каждую неделю.</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="producer@example.com" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Подписаться</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 BeatMaster Hub. Итоговый проект по веб-разработке.</p>
+    </footer>
+
+</body>
+</html>
